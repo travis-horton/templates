@@ -4,6 +4,9 @@ Newest first, back to the project's first day.
 
 ## December 2026
 
+**templates #17: Bump ws and socket.io-adapter in /simpleServer** · [PR #17](https://github.com/travis-horton/templates/pull/17) · merged 26.1209.0401 · v1.0.9
+- Behind the scenes: an automatic dependency update — "Bump ws and socket.io-adapter in /simpleServer".
+
 **templates #16: Bump body-parser from 1.20.8 to 1.20.9 in /simpleServer** · [PR #16](https://github.com/travis-horton/templates/pull/16) · merged 26.1209.0401 · v1.0.8
 - Behind the scenes: an automatic dependency update — "Bump body-parser from 1.20.8 to 1.20.9 in /simpleServer".
 
