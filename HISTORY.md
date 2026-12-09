@@ -4,6 +4,9 @@ Newest first, back to the project's first day.
 
 ## December 2026
 
+**templates #16: Bump body-parser from 1.20.8 to 1.20.9 in /simpleServer** · [PR #16](https://github.com/travis-horton/templates/pull/16) · merged 26.1209.0401 · v1.0.8
+- Behind the scenes: an automatic dependency update — "Bump body-parser from 1.20.8 to 1.20.9 in /simpleServer".
+
 **templates #14: Bump engine.io from 6.6.11 to 6.6.13 in /simpleServer** · [PR #14](https://github.com/travis-horton/templates/pull/14) · merged 26.1209.0359 · v1.0.7
 - Behind the scenes: an automatic dependency update — "Bump engine.io from 6.6.11 to 6.6.13 in /simpleServer".
 
