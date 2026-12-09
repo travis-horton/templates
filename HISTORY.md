@@ -2,6 +2,11 @@
 
 Newest first, back to the project's first day.
 
+## December 2026
+
+**templates #14: Bump engine.io from 6.6.11 to 6.6.13 in /simpleServer** · [PR #14](https://github.com/travis-horton/templates/pull/14) · merged 26.1209.0359 · v1.0.7
+- Behind the scenes: an automatic dependency update — "Bump engine.io from 6.6.11 to 6.6.13 in /simpleServer".
+
 ## October 2026
 
 **templates #13: the change log keeper, refreshed (current checkout step)** · [PR #13](https://github.com/travis-horton/templates/pull/13) · merged 26.1017.1358 · v1.0.6
