@@ -4,6 +4,9 @@ Newest first, back to the project's first day.
 
 ## December 2026
 
+**templates #18: library updates retry their merge instead of getting stuck** · [PR #18](https://github.com/travis-horton/templates/pull/18) · merged 26.1214.0959 · v1.0.11
+- Behind the scenes: the automatic Dependabot merge now retries when another update lands first, so a near-simultaneous pair no longer leaves one waiting by hand.
+
 **templates #15: Bump qs from 6.16.0 to 6.16.2 in /simpleServer** · [PR #15](https://github.com/travis-horton/templates/pull/15) · merged 26.1214.0928 · v1.0.10
 - Behind the scenes: an automatic dependency update — "Bump qs from 6.16.0 to 6.16.2 in /simpleServer".
 
